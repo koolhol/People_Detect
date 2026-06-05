@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+opencv-python
+ultralytics
+requests
+python-dateutil
