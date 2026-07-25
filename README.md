@@ -6,7 +6,7 @@
 
 | 구분 | 내용 |
 | --- | --- |
-| 개발 기간 | TBD |
+| 개발 기간 | 2026.06.10 ~ 2026.06.16 |
 | 배포 주소 | TBD |
 | 시연 영상 | [docs/videos/demo.mp4](docs/videos/demo.mp4) |
 | GitHub | https://github.com/junsuuuuuuuu/People_Detect |
