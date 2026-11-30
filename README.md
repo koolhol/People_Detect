@@ -9,7 +9,7 @@
 | 개발 기간 | 2026.06.10 ~ 2026.06.16 |
 | 배포 주소 | TBD |
 | 시연 영상 | [docs/videos/demo.mp4](docs/videos/demo.mp4) |
-| GitHub | https://github.com/junsuuuuuuuu/People_Detect |
+| GitHub | https://github.com/koolhol/People_Detect |
 
 ## 📌 프로젝트 소개
 
@@ -317,7 +317,7 @@ COCO 데이터셋에서 `0`은 `person` 클래스입니다.
 ### 1. Clone
 
 ```bash
-git clone https://github.com/junsuuuuuuuu/People_Detect.git
+git clone https://github.com/koolhol/People_Detect.git
 cd People_Detect
 ```
 
@@ -386,7 +386,7 @@ python run_analysis.py `
 
 | 이름 | 역할 | 담당 기능 | GitHub |
 | --- | --- | --- | --- |
-| junsu | Backend / AI / Data | YOLO 분석 로직, Streamlit 대시보드, 날씨 API 연동, CSV 저장 | [@junsuuuuuuuu](https://github.com/junsuuuuuuuu) |
+| junsu | Backend / AI / Data | YOLO 분석 로직, Streamlit 대시보드, 날씨 API 연동, CSV 저장 | [@koolhol](https://github.com/koolhol) |
 
 ## 📝 회고
 
